@@ -1,0 +1,62 @@
+[
+  {
+    "name": "江苏",
+    "abbreviation": "苏",
+    "abbreviation_origin": {
+      "source": "春秋战国时期吴国、楚国曾在此地建立过吴县（苏州）、姑苏城（苏州），苏州在古代有'姑苏'、'平江'等别称，简称'苏'即来源于苏州",
+      "period": "春秋战国至今",
+      "historical_context": "江苏地区历史悠久，春秋时期属吴国，战国时期属楚国。秦朝统一后，分属会稽、东海等郡。唐代设江南东道，宋代称江南东路。元代设江浙行中书省。明代称南直隶。清代康熙六年（1667年）分江南省为江苏、安徽两省。"
+    },
+    "related_stories": ["姑苏城外寒山寺", "乾隆下江南"],
+    "neighboring_provinces": ["上海", "浙江", "安徽", "山东"],
+    "region": "华东地区"
+  },
+  {
+    "name": "北京",
+    "abbreviation": "京",
+    "abbreviation_origin": {
+      "source": "北京古称燕都、燕京，历史上曾是辽南京、金中都、元大都、明清京师。'京'意为国都、京城",
+      "period": "辽代至今",
+      "historical_context": "北京有3000多年的建城史和800多年的建都史。辽代升为南京，称燕京；金代设中都；元代改称大都；明成祖朱棣迁都北京；清入关后继续定都北京。"
+    },
+    "related_stories": ["紫禁城", "颐和园", "天坛"],
+    "neighboring_provinces": ["河北", "天津"],
+    "region": "华北地区"
+  },
+  {
+    "name": "上海",
+    "abbreviation": "沪",
+    "abbreviation_origin": {
+      "source": "上海古称沪渎，'沪'是一种捕鱼工具（竹栅），古代吴淞江下游多用'沪'捕鱼，故得此名",
+      "period": "古代至今",
+      "historical_context": "上海在古代是海边渔村。唐代设华亭县。宋代设市舶司。明代设上海县。1843年开埠后迅速发展为国际贸易港口。1927年设上海市。"
+    },
+    "related_stories": ["外滩", "城隍庙", "豫园"],
+    "neighboring_provinces": ["江苏", "浙江"],
+    "region": "华东地区"
+  },
+  {
+    "name": "浙江",
+    "abbreviation": "浙",
+    "abbreviation_origin": {
+      "source": "得名于钱塘江，钱塘江古称浙江、曲江，因江流曲折而得名",
+      "period": "秦代至今",
+      "historical_context": "浙江历史悠久，河姆渡文化距今7000年。春秋时期属越国。秦朝设会稽郡。唐代设浙江东、西两道。宋代称两浙路。元代设江浙行中书省。明代设浙江承宣布政使司。"
+    },
+    "related_stories": ["西湖", "雷峰塔", "白蛇传"],
+    "neighboring_provinces": ["上海", "江苏", "安徽", "江西", "福建"],
+    "region": "华东地区"
+  },
+  {
+    "name": "广东",
+    "abbreviation": "粤",
+    "abbreviation_origin": {
+      "source": "古称南越，'越'与'粤'通用，故简称'粤'",
+      "period": "秦代至今",
+      "historical_context": "广东在秦朝属南海郡。汉代属交州。唐代设岭南道。宋代称广南东路。元代设广东道。明代设广东承宣布政使司。清代沿袭明代制度。"
+    },
+    "related_stories": ["广州十三行", "虎门销烟", "黄埔军校"],
+    "neighboring_provinces": ["福建", "江西", "湖南", "广西", "海南"],
+    "region": "华南地区"
+  }
+]
