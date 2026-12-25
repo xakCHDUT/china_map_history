@@ -1,62 +1,1266 @@
 [
   {
-    "name": "江苏",
-    "abbreviation": "苏",
-    "abbreviation_origin": {
-      "source": "春秋战国时期吴国、楚国曾在此地建立过吴县（苏州）、姑苏城（苏州），苏州在古代有'姑苏'、'平江'等别称，简称'苏'即来源于苏州",
-      "period": "春秋战国至今",
-      "historical_context": "江苏地区历史悠久，春秋时期属吴国，战国时期属楚国。秦朝统一后，分属会稽、东海等郡。唐代设江南东道，宋代称江南东路。元代设江浙行中书省。明代称南直隶。清代康熙六年（1667年）分江南省为江苏、安徽两省。"
-    },
-    "related_stories": ["姑苏城外寒山寺", "乾隆下江南"],
-    "neighboring_provinces": ["上海", "浙江", "安徽", "山东"],
-    "region": "华东地区"
+    "name": "北京",
+    "en": "Beijing",
+    "abbr": "京",
+    "alias": "",
+    "region": "华北",
+    "type": "直辖市",
+    "capital": "北京",
+    "kind": "名称",
+    "origin": "京取自北京的市名；京在传统汉语中亦有国都之义。",
+    "events": [
+      {
+        "period": "辽",
+        "detail": "燕京作为辽代重要都城",
+        "period_en": "Liao dynasty",
+        "detail_en": "Yanjing was an important Liao capital."
+      },
+      {
+        "period": "元至元九年（1272）",
+        "detail": "大都定名。",
+        "period_en": "1272",
+        "detail_en": "Dadu was named."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "北京市政府·北京的名称演变",
+        "url": "https://www.beijing.gov.cn/renwen/sy/whkb/201907/t20190715_1866582.html"
+      }
+    ],
+    "capital_en": "Beijing",
+    "origin_en": "Jing is taken from the city name Beijing; jing also traditionally means a capital."
   },
   {
-    "name": "北京",
-    "abbreviation": "京",
-    "abbreviation_origin": {
-      "source": "北京古称燕都、燕京，历史上曾是辽南京、金中都、元大都、明清京师。'京'意为国都、京城",
-      "period": "辽代至今",
-      "historical_context": "北京有3000多年的建城史和800多年的建都史。辽代升为南京，称燕京；金代设中都；元代改称大都；明成祖朱棣迁都北京；清入关后继续定都北京。"
-    },
-    "related_stories": ["紫禁城", "颐和园", "天坛"],
-    "neighboring_provinces": ["河北", "天津"],
-    "region": "华北地区"
+    "name": "天津",
+    "en": "Tianjin",
+    "abbr": "津",
+    "alias": "",
+    "region": "华北",
+    "type": "直辖市",
+    "capital": "天津",
+    "kind": "名称",
+    "origin": "津取自天津的市名；津也是渡口的古称。",
+    "events": [
+      {
+        "period": "1316",
+        "detail": "设海津镇",
+        "period_en": "1316",
+        "detail_en": "Haijin Town was established."
+      },
+      {
+        "period": "1404",
+        "detail": "天津卫设立",
+        "period_en": "1404",
+        "detail_en": "Tianjin Guard was established."
+      },
+      {
+        "period": "1731",
+        "detail": "升天津府",
+        "period_en": "1731",
+        "detail_en": "Tianjin became a prefecture."
+      },
+      {
+        "period": "1860",
+        "detail": "开埠。",
+        "period_en": "1860",
+        "detail_en": "The port opened to foreign trade."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "天津政务网·历史沿革",
+        "url": "https://www.tj.gov.cn/sq/tjgk/tjls/lsyg/"
+      }
+    ],
+    "capital_en": "Tianjin",
+    "origin_en": "Jin is taken from Tianjin and historically means a ferry crossing."
+  },
+  {
+    "name": "河北",
+    "en": "Hebei",
+    "abbr": "冀",
+    "alias": "",
+    "region": "华北",
+    "type": "省",
+    "capital": "石家庄",
+    "kind": "历史地名",
+    "origin": "冀与古代冀州地名有关；河北以黄河以北得名，并非古冀州疆域的原样延续。",
+    "events": [
+      {
+        "period": "古代",
+        "detail": "冀州是传统地理分区名称",
+        "period_en": "Ancient period",
+        "detail_en": "Jizhou was a traditional geographical designation."
+      },
+      {
+        "period": "1928",
+        "detail": "直隶省改称河北省。",
+        "period_en": "1928",
+        "detail_en": "Zhili Province was renamed Hebei."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "河北省社会科学院·河北历史地名",
+        "url": "https://www.hebsky.org.cn/c/2019-12-05/534247.html"
+      }
+    ],
+    "capital_en": "Shijiazhuang",
+    "origin_en": "Ji recalls the historical region Jizhou. Hebei means north of the Yellow River; its modern boundaries are not those of ancient Jizhou."
+  },
+  {
+    "name": "山西",
+    "en": "Shanxi",
+    "abbr": "晋",
+    "alias": "",
+    "region": "华北",
+    "type": "省",
+    "capital": "太原",
+    "kind": "古国",
+    "origin": "晋来自春秋时期的晋国；山西省名则与太行山以西有关。",
+    "events": [
+      {
+        "period": "春秋",
+        "detail": "晋国成为重要诸侯国",
+        "period_en": "Spring and Autumn",
+        "detail_en": "Jin became a major state."
+      },
+      {
+        "period": "明代",
+        "detail": "设置山西承宣布政使司。",
+        "period_en": "Ming dynasty",
+        "detail_en": "A Shanxi provincial administration was established."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "中国测绘学会·山西",
+        "url": "https://www.csgpc.org/detail/19265.html"
+      }
+    ],
+    "capital_en": "Taiyuan",
+    "origin_en": "Jin refers to the Spring and Autumn state of Jin. Shanxi means west of the Taihang Mountains."
+  },
+  {
+    "name": "内蒙古",
+    "en": "Inner Mongolia",
+    "abbr": "内蒙古",
+    "alias": "",
+    "region": "华北",
+    "type": "自治区",
+    "capital": "呼和浩特",
+    "kind": "名称",
+    "origin": "内蒙古为地理名称，教材常用简称也是内蒙古；机动车号牌中的蒙不等同于此处简称。",
+    "events": [
+      {
+        "period": "1947年5月1日",
+        "detail": "内蒙古自治政府成立",
+        "period_en": "1 May 1947",
+        "detail_en": "The Inner Mongolia Autonomous Government was founded."
+      },
+      {
+        "period": "1949年12月2日",
+        "detail": "更名为内蒙古自治区人民政府。",
+        "period_en": "2 December 1949",
+        "detail_en": "It was renamed the People's Government of Inner Mongolia Autonomous Region."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "国家林草局·党史上的今天",
+        "url": "https://www.forestry.gov.cn/lyj/1/dszl/20260809/683678.html"
+      }
+    ],
+    "capital_en": "Hohhot",
+    "origin_en": "Inner Mongolia is the standard short form in the cited educational table. Meng is used on vehicle plates, a different convention."
+  },
+  {
+    "name": "辽宁",
+    "en": "Liaoning",
+    "abbr": "辽",
+    "alias": "",
+    "region": "东北",
+    "type": "省",
+    "capital": "沈阳",
+    "kind": "名称",
+    "origin": "辽取辽宁首字；辽东、辽西等地名与辽河流域的历史地理密切相关。",
+    "events": [
+      {
+        "period": "战国",
+        "detail": "燕设置辽东、辽西郡",
+        "period_en": "Warring States",
+        "detail_en": "Yan established Liaodong and Liaoxi commanderies."
+      },
+      {
+        "period": "清代",
+        "detail": "盛京是东北重要政治中心。",
+        "period_en": "Qing dynasty",
+        "detail_en": "Shengjing was an important political centre in the northeast."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "辽宁省政府·历史沿革",
+        "url": "https://www.ln.gov.cn/web/sqgk/lsyg/index.shtml"
+      }
+    ],
+    "capital_en": "Shenyang",
+    "origin_en": "Liao is the first character of Liaoning; historic names Liaodong and Liaoxi relate to the Liao River region."
+  },
+  {
+    "name": "吉林",
+    "en": "Jilin",
+    "abbr": "吉",
+    "alias": "",
+    "region": "东北",
+    "type": "省",
+    "capital": "长春",
+    "kind": "名称",
+    "origin": "吉取吉林首字；省名承自原省会吉林市，其名称与当地历史地名有关。",
+    "events": [
+      {
+        "period": "清代",
+        "detail": "吉林成为东北重要行政名称",
+        "period_en": "Qing dynasty",
+        "detail_en": "Jilin became an important administrative name."
+      },
+      {
+        "period": "近现代",
+        "detail": "吉林省行政中心迁至长春。",
+        "period_en": "Modern period",
+        "detail_en": "Changchun became the provincial administrative centre."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "吉林省地方志·吉林省名",
+        "url": "https://dfz.jl.gov.cn/zsjl/201901/t20190122_5497810.html"
+      }
+    ],
+    "capital_en": "Changchun",
+    "origin_en": "Ji is the first character of Jilin; the province took its name from the former provincial capital Jilin City."
+  },
+  {
+    "name": "黑龙江",
+    "en": "Heilongjiang",
+    "abbr": "黑",
+    "alias": "",
+    "region": "东北",
+    "type": "省",
+    "capital": "哈尔滨",
+    "kind": "名称",
+    "origin": "黑取黑龙江首字，省名源于同名河流。",
+    "events": [
+      {
+        "period": "1683",
+        "detail": "清设黑龙江将军",
+        "period_en": "1683",
+        "detail_en": "The Qing established the Heilongjiang military governorship."
+      },
+      {
+        "period": "1907",
+        "detail": "设置行省",
+        "period_en": "1907",
+        "detail_en": "A province was established."
+      },
+      {
+        "period": "1954",
+        "detail": "黑龙江省与松江省合并。",
+        "period_en": "1954",
+        "detail_en": "Heilongjiang and Songjiang provinces merged."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "黑龙江省政府·历史沿革",
+        "url": "https://www.hlj.gov.cn/hlj/c108496/list_left_tt.shtml"
+      }
+    ],
+    "capital_en": "Harbin",
+    "origin_en": "Hei is the first character of Heilongjiang, the name of both the province and the river."
   },
   {
     "name": "上海",
-    "abbreviation": "沪",
-    "abbreviation_origin": {
-      "source": "上海古称沪渎，'沪'是一种捕鱼工具（竹栅），古代吴淞江下游多用'沪'捕鱼，故得此名",
-      "period": "古代至今",
-      "historical_context": "上海在古代是海边渔村。唐代设华亭县。宋代设市舶司。明代设上海县。1843年开埠后迅速发展为国际贸易港口。1927年设上海市。"
-    },
-    "related_stories": ["外滩", "城隍庙", "豫园"],
-    "neighboring_provinces": ["江苏", "浙江"],
-    "region": "华东地区"
+    "en": "Shanghai",
+    "abbr": "沪",
+    "alias": "申",
+    "region": "华东",
+    "type": "直辖市",
+    "capital": "上海",
+    "kind": "历史地名",
+    "origin": "沪与古代沿江捕鱼工具沪及沪渎地名有关；申是上海的传统别称。",
+    "events": [
+      {
+        "period": "古代",
+        "detail": "沪渎成为当地地名",
+        "period_en": "Ancient period",
+        "detail_en": "Hudu was a local geographical name."
+      },
+      {
+        "period": "近代",
+        "detail": "上海由县城逐步发展为重要港口城市。",
+        "period_en": "Modern period",
+        "detail_en": "Shanghai developed from a county town into an important port."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "上海市统计局·历史沿革",
+        "url": "https://tjj.sh.gov.cn/lsyg/20181120/0014-216896.html"
+      }
+    ],
+    "capital_en": "Shanghai",
+    "origin_en": "Hu is associated with a historic fishing device and the place name Hudu. Shen is a traditional alternative name for Shanghai."
+  },
+  {
+    "name": "江苏",
+    "en": "Jiangsu",
+    "abbr": "苏",
+    "alias": "",
+    "region": "华东",
+    "type": "省",
+    "capital": "南京",
+    "kind": "名称",
+    "origin": "江苏省名取江宁、苏州两府的首字，苏为省名简称。",
+    "events": [
+      {
+        "period": "1667",
+        "detail": "清代江南省分置，江苏得名。",
+        "period_en": "1667",
+        "detail_en": "Jiangnan Province was divided under the Qing and Jiangsu acquired its name."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "江苏省政府·政区沿革",
+        "url": "https://www.js.gov.cn/col/col89198/index.html"
+      }
+    ],
+    "capital_en": "Nanjing",
+    "origin_en": "Jiangsu combines the first characters of Jiangning and Suzhou prefectures; Su is the provincial abbreviation."
   },
   {
     "name": "浙江",
-    "abbreviation": "浙",
-    "abbreviation_origin": {
-      "source": "得名于钱塘江，钱塘江古称浙江、曲江，因江流曲折而得名",
-      "period": "秦代至今",
-      "historical_context": "浙江历史悠久，河姆渡文化距今7000年。春秋时期属越国。秦朝设会稽郡。唐代设浙江东、西两道。宋代称两浙路。元代设江浙行中书省。明代设浙江承宣布政使司。"
-    },
-    "related_stories": ["西湖", "雷峰塔", "白蛇传"],
-    "neighboring_provinces": ["上海", "江苏", "安徽", "江西", "福建"],
-    "region": "华东地区"
+    "en": "Zhejiang",
+    "abbr": "浙",
+    "alias": "",
+    "region": "华东",
+    "type": "省",
+    "capital": "杭州",
+    "kind": "山水",
+    "origin": "浙江得名于钱塘江的古称浙江，浙为省名简称。",
+    "events": [
+      {
+        "period": "传统地理",
+        "detail": "钱塘江亦称浙江",
+        "period_en": "Traditional geography",
+        "detail_en": "The Qiantang River was also called Zhejiang."
+      },
+      {
+        "period": "省名",
+        "detail": "以江名沿用为省名。",
+        "period_en": "Provincial name",
+        "detail_en": "The river name was adopted for the province."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "长三角概况·上海市应急管理局",
+        "url": "https://yjglj.sh.gov.cn/csj/ztgk/"
+      }
+    ],
+    "capital_en": "Hangzhou",
+    "origin_en": "Zhejiang takes its name from an old name for the Qiantang River. Zhe is its abbreviation."
+  },
+  {
+    "name": "安徽",
+    "en": "Anhui",
+    "abbr": "皖",
+    "alias": "",
+    "region": "华东",
+    "type": "省",
+    "capital": "合肥",
+    "kind": "历史地名",
+    "origin": "皖与古皖国及皖山、皖水相关；安徽则取安庆、徽州的首字。",
+    "events": [
+      {
+        "period": "春秋",
+        "detail": "古皖国地名线索",
+        "period_en": "Spring and Autumn",
+        "detail_en": "The place name Wan is associated with this period."
+      },
+      {
+        "period": "1667",
+        "detail": "清代设安徽省。",
+        "period_en": "1667",
+        "detail_en": "Anhui Province was established under the Qing."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "安徽省人民检察院·省情",
+        "url": "https://www.ah.jcy.gov.cn/zjwj/syjj/201911/t20191126_2729985.shtml"
+      }
+    ],
+    "capital_en": "Hefei",
+    "origin_en": "Wan is associated with the ancient state of Wan and local mountains and waters of that name. Anhui combines Anqing and Huizhou."
+  },
+  {
+    "name": "福建",
+    "en": "Fujian",
+    "abbr": "闽",
+    "alias": "",
+    "region": "华东",
+    "type": "省",
+    "capital": "福州",
+    "kind": "历史地名",
+    "origin": "闽是古老的区域名称，见于闽中郡、闽国等历史建置。",
+    "events": [
+      {
+        "period": "前221",
+        "detail": "秦设闽中郡",
+        "period_en": "221 BCE",
+        "detail_en": "The Qin established Minzhong Commandery."
+      },
+      {
+        "period": "733",
+        "detail": "唐设置福建经略使",
+        "period_en": "733",
+        "detail_en": "The Tang established the Fujian military administration."
+      },
+      {
+        "period": "五代",
+        "detail": "闽国建立。",
+        "period_en": "Five Dynasties",
+        "detail_en": "The state of Min emerged."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "福建统计年鉴·历史沿革",
+        "url": "https://tjj.fj.gov.cn/tongjinianjian/dz07/html/0100c.htm"
+      }
+    ],
+    "capital_en": "Fuzhou",
+    "origin_en": "Min is an ancient regional name that appears in institutions such as Minzhong Commandery and the state of Min."
+  },
+  {
+    "name": "江西",
+    "en": "Jiangxi",
+    "abbr": "赣",
+    "alias": "",
+    "region": "华东",
+    "type": "省",
+    "capital": "南昌",
+    "kind": "山水",
+    "origin": "赣源于贯穿江西的重要水系赣江；江西省名与历史区域名称有关。",
+    "events": [
+      {
+        "period": "唐代",
+        "detail": "江南西道是江西名称的重要线索",
+        "period_en": "Tang dynasty",
+        "detail_en": "Jiangnan West Circuit is an important clue to the origin of Jiangxi."
+      },
+      {
+        "period": "传统地理",
+        "detail": "赣江贯穿省境。",
+        "period_en": "Traditional geography",
+        "detail_en": "The Gan River runs through the province."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "中国测绘学会·江西",
+        "url": "https://www.csgpc.org/detail/19649.html"
+      }
+    ],
+    "capital_en": "Nanchang",
+    "origin_en": "Gan comes from the Gan River, a major waterway in Jiangxi. The province name reflects a historical regional designation."
+  },
+  {
+    "name": "山东",
+    "en": "Shandong",
+    "abbr": "鲁",
+    "alias": "",
+    "region": "华东",
+    "type": "省",
+    "capital": "济南",
+    "kind": "古国",
+    "origin": "鲁与周代鲁国有关。齐鲁是山东的重要文化称谓，鲁并不表示全省都曾属于鲁国。",
+    "events": [
+      {
+        "period": "西周至春秋",
+        "detail": "齐国、鲁国在今山东一带发展",
+        "period_en": "Western Zhou to Spring and Autumn",
+        "detail_en": "The states of Qi and Lu developed in this area."
+      },
+      {
+        "period": "文化遗存",
+        "detail": "曲阜鲁国故城保留历史线索。",
+        "period_en": "Archaeological heritage",
+        "detail_en": "The ancient Lu capital site at Qufu preserves historical evidence."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "山东宣传网·齐鲁记",
+        "url": "https://www.sdxc.gov.cn/whql/ys/202507/t20250701_16150475.htm"
+      }
+    ],
+    "capital_en": "Jinan",
+    "origin_en": "Lu refers to the Zhou-period state of Lu. Qi and Lu are cultural names for Shandong, not a claim that all of modern Shandong was part of Lu."
+  },
+  {
+    "name": "河南",
+    "en": "Henan",
+    "abbr": "豫",
+    "alias": "",
+    "region": "华中",
+    "type": "省",
+    "capital": "郑州",
+    "kind": "历史地名",
+    "origin": "豫源于传统九州之一豫州；河南省名指黄河以南的地理方位。",
+    "events": [
+      {
+        "period": "古代",
+        "detail": "豫州成为传统地域名称。",
+        "period_en": "Ancient period",
+        "detail_en": "Yuzhou became a traditional geographical designation."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "国务院侨办·河南概况",
+        "url": "https://www.gqb.gov.cn/news/2009/0923/15831.shtml"
+      }
+    ],
+    "capital_en": "Zhengzhou",
+    "origin_en": "Yu refers to Yuzhou, one of the traditional Nine Regions. Henan describes the area south of the Yellow River."
+  },
+  {
+    "name": "湖北",
+    "en": "Hubei",
+    "abbr": "鄂",
+    "alias": "",
+    "region": "华中",
+    "type": "省",
+    "capital": "武汉",
+    "kind": "历史地名",
+    "origin": "鄂来自古代鄂地名；湖北省名表示洞庭湖以北。",
+    "events": [
+      {
+        "period": "秦代",
+        "detail": "今湖北多地属南郡等郡",
+        "period_en": "Qin dynasty",
+        "detail_en": "Much of modern Hubei belonged to Nan Commandery and other commanderies."
+      },
+      {
+        "period": "清代",
+        "detail": "湖广分置湖北、湖南。",
+        "period_en": "Qing dynasty",
+        "detail_en": "Huguang was divided into Hubei and Hunan."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "湖北省委外事办·历史沿革",
+        "url": "https://www.fohb.gov.cn/info/2023-05/20230510091200_246.html"
+      }
+    ],
+    "capital_en": "Wuhan",
+    "origin_en": "E comes from the historical place name E. Hubei describes an area north of Dongting Lake."
+  },
+  {
+    "name": "湖南",
+    "en": "Hunan",
+    "abbr": "湘",
+    "alias": "",
+    "region": "华中",
+    "type": "省",
+    "capital": "长沙",
+    "kind": "山水",
+    "origin": "湘来自湘江；湖南省名表示洞庭湖以南。",
+    "events": [
+      {
+        "period": "唐代",
+        "detail": "设湖南观察使",
+        "period_en": "Tang dynasty",
+        "detail_en": "A Hunan administrative office was established."
+      },
+      {
+        "period": "清代",
+        "detail": "湖广分置，湖南成省。",
+        "period_en": "Qing dynasty",
+        "detail_en": "Huguang was divided and Hunan became a province."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "湖南省政府·省情简介",
+        "url": "https://hunan.gov.cn/hnszf/jxxx/hngk/sqjs/sqjs.html"
+      }
+    ],
+    "capital_en": "Changsha",
+    "origin_en": "Xiang comes from the Xiang River. Hunan describes an area south of Dongting Lake."
   },
   {
     "name": "广东",
-    "abbreviation": "粤",
-    "abbreviation_origin": {
-      "source": "古称南越，'越'与'粤'通用，故简称'粤'",
-      "period": "秦代至今",
-      "historical_context": "广东在秦朝属南海郡。汉代属交州。唐代设岭南道。宋代称广南东路。元代设广东道。明代设广东承宣布政使司。清代沿袭明代制度。"
-    },
-    "related_stories": ["广州十三行", "虎门销烟", "黄埔军校"],
-    "neighboring_provinces": ["福建", "江西", "湖南", "广西", "海南"],
-    "region": "华南地区"
+    "en": "Guangdong",
+    "abbr": "粤",
+    "alias": "",
+    "region": "华南",
+    "type": "省",
+    "capital": "广州",
+    "kind": "历史地名",
+    "origin": "粤与古代百越及南粤名称有关，后来成为广东简称；不能将古越的范围等同于广东边界。",
+    "events": [
+      {
+        "period": "秦代",
+        "detail": "岭南设置南海等郡",
+        "period_en": "Qin dynasty",
+        "detail_en": "Nanhai and other commanderies were established in Lingnan."
+      },
+      {
+        "period": "近现代",
+        "detail": "广东沿用粤为简称。",
+        "period_en": "Modern period",
+        "detail_en": "Yue continued as Guangdong's abbreviation."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "广东省政府港澳办·概况",
+        "url": "https://www.gdhmo.gov.cn/gaikuang/content/post_70419.html"
+      }
+    ],
+    "capital_en": "Guangzhou",
+    "origin_en": "Yue is related to historical Baiyue and Nanyue names. Ancient Yue territories should not be equated with modern Guangdong."
+  },
+  {
+    "name": "广西",
+    "en": "Guangxi",
+    "abbr": "桂",
+    "alias": "",
+    "region": "华南",
+    "type": "自治区",
+    "capital": "南宁",
+    "kind": "历史地名",
+    "origin": "桂与桂林郡等古地名有关。",
+    "events": [
+      {
+        "period": "秦代",
+        "detail": "设桂林郡",
+        "period_en": "Qin dynasty",
+        "detail_en": "Guilin Commandery was established."
+      },
+      {
+        "period": "1958",
+        "detail": "广西壮族自治区成立（当时称广西僮族自治区）。",
+        "period_en": "1958",
+        "detail_en": "The Guangxi Zhuang Autonomous Region was founded, with a historical variant of the character for Zhuang in its name."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "广西政协·广西第一古城",
+        "url": "https://www.gxzx.gov.cn/index.php?a=show&c=index&catid=14&id=8036&m=content"
+      }
+    ],
+    "capital_en": "Nanning",
+    "origin_en": "Gui is associated with historical place names such as Guilin Commandery."
+  },
+  {
+    "name": "海南",
+    "en": "Hainan",
+    "abbr": "琼",
+    "alias": "",
+    "region": "华南",
+    "type": "省",
+    "capital": "海口",
+    "kind": "历史地名",
+    "origin": "琼与琼州等历史地名有关。",
+    "events": [
+      {
+        "period": "1988",
+        "detail": "全国人大决定设立海南省。",
+        "period_en": "1988",
+        "detail_en": "The National People's Congress decided to establish Hainan Province."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "全国人大设立海南省决定·新华报业转载",
+        "url": "https://jsnews.jschina.com.cn/zt2024/fzsxxxpt/hdxf/xffl/202404/t20240408_3387393.shtml"
+      }
+    ],
+    "capital_en": "Haikou",
+    "origin_en": "Qiong is associated with historical names such as Qiongzhou."
+  },
+  {
+    "name": "重庆",
+    "en": "Chongqing",
+    "abbr": "渝",
+    "alias": "",
+    "region": "西南",
+    "type": "直辖市",
+    "capital": "重庆",
+    "kind": "历史地名",
+    "origin": "渝来自古渝州；重庆是另一历史名称。",
+    "events": [
+      {
+        "period": "583",
+        "detail": "隋代设渝州",
+        "period_en": "583",
+        "detail_en": "Yuzhou was established under the Sui."
+      },
+      {
+        "period": "1189",
+        "detail": "重庆府得名",
+        "period_en": "1189",
+        "detail_en": "Chongqing Prefecture acquired its name."
+      },
+      {
+        "period": "1997",
+        "detail": "重庆直辖市设立。",
+        "period_en": "1997",
+        "detail_en": "Chongqing Municipality was established."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "重庆市政府·城市概况",
+        "url": "https://cq.gov.cn/zjcq/sqgk/cqsq/202412/t20241231_14378256.html"
+      }
+    ],
+    "capital_en": "Chongqing",
+    "origin_en": "Yu comes from the historical name Yuzhou; Chongqing is a separate historical name."
+  },
+  {
+    "name": "四川",
+    "en": "Sichuan",
+    "abbr": "川/蜀",
+    "alias": "",
+    "region": "西南",
+    "type": "省",
+    "capital": "成都",
+    "kind": "古国/名称",
+    "origin": "川取四川省名，蜀来自古蜀；四川由宋代川峡四路相关名称演变，并非指四条河。",
+    "events": [
+      {
+        "period": "古代",
+        "detail": "巴、蜀文化在该区域发展",
+        "period_en": "Ancient period",
+        "detail_en": "Ba and Shu cultures developed in the region."
+      },
+      {
+        "period": "宋代",
+        "detail": "川峡四路是四川名称的重要历史线索。",
+        "period_en": "Song dynasty",
+        "detail_en": "The four circuits of Chuanxia are an important clue to the name Sichuan."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "中国测绘学会·四川",
+        "url": "https://www.csgpc.org/detail/8112.html"
+      }
+    ],
+    "capital_en": "Chengdu",
+    "origin_en": "Chuan comes from Sichuan, while Shu recalls ancient Shu. Sichuan developed from the Song-era four circuits of Chuanxia, not four rivers."
+  },
+  {
+    "name": "贵州",
+    "en": "Guizhou",
+    "abbr": "贵/黔",
+    "alias": "",
+    "region": "西南",
+    "type": "省",
+    "capital": "贵阳",
+    "kind": "名称/历史地名",
+    "origin": "贵取贵州省名；黔与黔中道等历史地名相关。",
+    "events": [
+      {
+        "period": "唐代",
+        "detail": "设黔中道",
+        "period_en": "Tang dynasty",
+        "detail_en": "Qianzhong Circuit was established."
+      },
+      {
+        "period": "明代",
+        "detail": "设贵州布政使司",
+        "period_en": "Ming dynasty",
+        "detail_en": "A Guizhou provincial administration was formed."
+      },
+      {
+        "period": "清代",
+        "detail": "贵州省沿用。",
+        "period_en": "Qing dynasty",
+        "detail_en": "Guizhou Province continued."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "上海市档案馆·贵州历史",
+        "url": "https://www.shda.gov.cn/ggfw/wszl/qzbt/f.html"
+      }
+    ],
+    "capital_en": "Guiyang",
+    "origin_en": "Gui is taken from Guizhou; Qian refers to historical names such as Qianzhong Circuit."
+  },
+  {
+    "name": "云南",
+    "en": "Yunnan",
+    "abbr": "云/滇",
+    "alias": "",
+    "region": "西南",
+    "type": "省",
+    "capital": "昆明",
+    "kind": "名称/古国",
+    "origin": "云取云南首字；滇与古滇国、滇池等历史地理名称有关。",
+    "events": [
+      {
+        "period": "战国至汉代",
+        "detail": "古滇文明",
+        "period_en": "Warring States to Han",
+        "detail_en": "Ancient Dian civilization."
+      },
+      {
+        "period": "考古线索",
+        "detail": "石寨山、河泊所遗址提供认识古滇的实物证据。",
+        "period_en": "Archaeological evidence",
+        "detail_en": "Shizhaishan and Hebosuo provide material evidence of ancient Dian."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "云南宣传网·探秘古滇国",
+        "url": "https://www.ynxc.gov.cn/html/2023/dazaoxuanchuantiejun_0927/549.html"
+      }
+    ],
+    "capital_en": "Kunming",
+    "origin_en": "Yun is the first character of Yunnan; Dian relates to the ancient Dian state and geographical names such as Dian Lake."
+  },
+  {
+    "name": "西藏",
+    "en": "Tibet",
+    "abbr": "藏",
+    "alias": "",
+    "region": "西南",
+    "type": "自治区",
+    "capital": "拉萨",
+    "kind": "名称",
+    "origin": "藏取西藏地名中的藏字；其历史地域名称与现代自治区名称应区分。",
+    "events": [
+      {
+        "period": "1959",
+        "detail": "西藏民主改革",
+        "period_en": "1959",
+        "detail_en": "Democratic reform in Tibet."
+      },
+      {
+        "period": "1965",
+        "detail": "西藏自治区成立。",
+        "period_en": "1965",
+        "detail_en": "Tibet Autonomous Region was established."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "西藏自治区政府·西藏民主改革60年",
+        "url": "https://www.xizang.gov.cn/xwzx_406/ztzl_416/cxzt/xzzzqrmzffzyjzx/zxdt/xzzzqrmzffzyjzx_398/201905/t20190508_68808.html"
+      }
+    ],
+    "capital_en": "Lhasa",
+    "origin_en": "Zang comes from the Chinese place name Xizang; historical regional names and the modern autonomous region should be distinguished."
+  },
+  {
+    "name": "陕西",
+    "en": "Shaanxi",
+    "abbr": "陕/秦",
+    "alias": "",
+    "region": "西北",
+    "type": "省",
+    "capital": "西安",
+    "kind": "名称/古国",
+    "origin": "陕取陕西，名称与陕原以西有关；秦来自古秦国。",
+    "events": [
+      {
+        "period": "周秦时期",
+        "detail": "秦国逐渐发展",
+        "period_en": "Zhou and Qin periods",
+        "detail_en": "The state of Qin developed."
+      },
+      {
+        "period": "传统地理",
+        "detail": "陕原以西的区域名称演变。",
+        "period_en": "Traditional geography",
+        "detail_en": "The name for the area west of Shanyuan evolved."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "陕西省地方志·省志",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923618024367715.pdf#page=17"
+      }
+    ],
+    "capital_en": "Xi'an",
+    "origin_en": "Shan comes from Shaanxi, a name related to the area west of Shanyuan. Qin refers to the ancient state of Qin."
+  },
+  {
+    "name": "甘肃",
+    "en": "Gansu",
+    "abbr": "甘/陇",
+    "alias": "",
+    "region": "西北",
+    "type": "省",
+    "capital": "兰州",
+    "kind": "名称/山水",
+    "origin": "甘取甘肃，名称与甘州、肃州有关；陇与陇山、陇右等地理名称有关。",
+    "events": [
+      {
+        "period": "古代",
+        "detail": "甘州、肃州和陇右等地名演变",
+        "period_en": "Ancient period",
+        "detail_en": "Names such as Ganzhou, Suzhou and Longyou evolved."
+      },
+      {
+        "period": "元代",
+        "detail": "设置甘肃行省。",
+        "period_en": "Yuan dynasty",
+        "detail_en": "Gansu provincial administration was established."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "中国民航西北地区管理局·甘肃",
+        "url": "https://xb.caac.gov.cn/yqlj/szfmhw/art/2026/art_f6646d9077704c3891b4b252a6b2b02a.html"
+      }
+    ],
+    "capital_en": "Lanzhou",
+    "origin_en": "Gan comes from Gansu, a name associated with Ganzhou and Suzhou. Long relates to Longshan and Longyou."
+  },
+  {
+    "name": "青海",
+    "en": "Qinghai",
+    "abbr": "青",
+    "alias": "",
+    "region": "西北",
+    "type": "省",
+    "capital": "西宁",
+    "kind": "名称",
+    "origin": "青取青海首字，省名来自青海湖。",
+    "events": [
+      {
+        "period": "1928",
+        "detail": "决定设置青海省",
+        "period_en": "1928",
+        "detail_en": "The decision to establish Qinghai Province was made."
+      },
+      {
+        "period": "1929",
+        "detail": "省政府成立。",
+        "period_en": "1929",
+        "detail_en": "The provincial government was formed."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "中国藏学研究中心·青海",
+        "url": "https://www.tibetology.ac.cn/2025-12/28/content_43321377.htm"
+      }
+    ],
+    "capital_en": "Xining",
+    "origin_en": "Qing is taken from Qinghai, named for Qinghai Lake."
+  },
+  {
+    "name": "宁夏",
+    "en": "Ningxia",
+    "abbr": "宁",
+    "alias": "",
+    "region": "西北",
+    "type": "自治区",
+    "capital": "银川",
+    "kind": "名称",
+    "origin": "宁取宁夏首字。",
+    "events": [
+      {
+        "period": "1958年10月25日",
+        "detail": "宁夏回族自治区成立。",
+        "period_en": "25 October 1958",
+        "detail_en": "Ningxia Hui Autonomous Region was founded."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "中国民航西北地区管理局·宁夏",
+        "url": "https://xb.caac.gov.cn/yqlj/szfmhw/art/2026/art_0aa8302820b14b87b04ae7bafb219d2e.html"
+      }
+    ],
+    "capital_en": "Yinchuan",
+    "origin_en": "Ning is the first character of Ningxia."
+  },
+  {
+    "name": "新疆",
+    "en": "Xinjiang",
+    "abbr": "新",
+    "alias": "",
+    "region": "西北",
+    "type": "自治区",
+    "capital": "乌鲁木齐",
+    "kind": "名称",
+    "origin": "新取新疆首字。",
+    "events": [
+      {
+        "period": "1884",
+        "detail": "清设新疆省",
+        "period_en": "1884",
+        "detail_en": "The Qing established Xinjiang Province."
+      },
+      {
+        "period": "1955年10月1日",
+        "detail": "新疆维吾尔自治区成立。",
+        "period_en": "1 October 1955",
+        "detail_en": "Xinjiang Uygur Autonomous Region was founded."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "新疆自治区政府·概况",
+        "url": "https://www.xinjiang.gov.cn/xinjiang/c112857/xjsghdf.shtml"
+      }
+    ],
+    "capital_en": "Urumqi",
+    "origin_en": "Xin is the first character of Xinjiang."
+  },
+  {
+    "name": "香港",
+    "en": "Hong Kong",
+    "abbr": "港",
+    "alias": "",
+    "region": "华南",
+    "type": "特别行政区",
+    "capital": "香港",
+    "kind": "名称",
+    "origin": "港取香港名称中的港字。",
+    "events": [
+      {
+        "period": "1997年7月1日",
+        "detail": "香港特别行政区成立。",
+        "period_en": "1 July 1997",
+        "detail_en": "Hong Kong Special Administrative Region was established."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "香港基本法·序言",
+        "url": "https://www.basiclaw.gov.hk/sc/basiclaw/preamble.html"
+      }
+    ],
+    "capital_en": "Hong Kong",
+    "origin_en": "Gang is taken from the Chinese name Xianggang (Hong Kong)."
+  },
+  {
+    "name": "澳门",
+    "en": "Macao",
+    "abbr": "澳",
+    "alias": "",
+    "region": "华南",
+    "type": "特别行政区",
+    "capital": "澳门",
+    "kind": "名称",
+    "origin": "澳取澳门地名中的澳字，澳有港湾之义。",
+    "events": [
+      {
+        "period": "历史地名",
+        "detail": "濠镜、澳门等名称沿用",
+        "period_en": "Historical place names",
+        "detail_en": "Names such as Haojing and Aomen were used."
+      },
+      {
+        "period": "1999年12月20日",
+        "detail": "澳门特别行政区成立。",
+        "period_en": "20 December 1999",
+        "detail_en": "Macao Special Administrative Region was established."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "澳门旅游局·简史",
+        "url": "https://www.macaotourism.gov.mo/zh-hans/travelessential/about-macao/brief-history"
+      }
+    ],
+    "capital_en": "Macao",
+    "origin_en": "Ao is taken from the Chinese name Aomen (Macao); ao also refers to a harbour or bay."
+  },
+  {
+    "name": "台湾",
+    "en": "Taiwan",
+    "abbr": "台",
+    "alias": "",
+    "region": "华东",
+    "type": "省",
+    "capital": "台北",
+    "kind": "名称",
+    "origin": "台取台湾首字。",
+    "events": [
+      {
+        "period": "历史沿革",
+        "detail": "台湾历代地名及行政建置不断演变",
+        "period_en": "Historical development",
+        "detail_en": "The island's historical names and administrative institutions evolved."
+      },
+      {
+        "period": "1885",
+        "detail": "清廷决定台湾建省。",
+        "period_en": "1885",
+        "detail_en": "The Qing decided to establish Taiwan as a province."
+      }
+    ],
+    "sources": [
+      {
+        "title": "国家智慧教育平台·地理教材（省级行政区简称表）",
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1a27180c-f282-4d45-b3ce-138c72905df4.pkg/pdf.pdf#page=11"
+      },
+      {
+        "title": "外交部·台湾问题与中国的统一",
+        "url": "https://www.mfa.gov.cn/web/ziliao_674904/zcwj_674915/200011/t20001107_9868788.shtml"
+      }
+    ],
+    "capital_en": "Taipei",
+    "origin_en": "Tai is the first character of Taiwan."
   }
 ]
