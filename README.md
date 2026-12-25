@@ -1,132 +1,66 @@
-# 中国历史地图 - 省份简称由来应用
+# 中国历史地图 · 省名与简称
 
-一个展示中国地图和各省份简称由来的桌面应用程序。
+探索中国 34 个省级行政区的简称、名称来源及历史建置。延续原项目的左侧搜索、中间区域导航、右侧资料面板设计，提供桌面版和无需安装依赖的离线网页版。
 
-## 功能特性
+## 开始使用
 
-- 🗺️ 交互式中国地图
-- 📍 34个省份的详细资料
-- 🔍 搜索和筛选功能
-- 📜 丰富的历史背景和典故
-- 💻 跨平台桌面应用（Windows/Mac/Linux）
+**最简单：** 下载本仓库后，双击 `index.html` 即可使用。文字资料和示意导航完全离线；点击「加载真实地理地图」从数据提供方在线读取，或导入本地 GeoJSON 后完全离线使用真实地图。不需要服务器、账户或任何扩展。可在手机、平板和电脑浏览器上打开。
 
-## 技术栈
-
-- **GUI框架：** PyQt5
-- **地图可视化：** pyecharts
-- **数据处理：** pandas
-- **数据格式：** JSON
-
-## 安装步骤
-
-### 1. 克隆项目
-
-```bash
-git clone <repository-url>
-cd china_map_history
-```
-
-### 2. 创建虚拟环境
+**使用桌面版：** Python 3.9+，可创建虚拟环境后安装可选依赖：
 
 ```bash
 python -m venv venv
-```
-
-### 3. 激活虚拟环境
-
-**Windows:**
-```bash
-venv\Scripts\activate
-```
-
-**Mac/Linux:**
-```bash
-source venv/bin/activate
-```
-
-### 4. 安装依赖
-
-```bash
-pip install -r requirements.txt
-```
-
-### 5. 运行应用
-
-```bash
+# Windows: venv\Scripts\activate
+# macOS/Linux: source venv/bin/activate
+python -m pip install -r requirements.txt
 python main.py
 ```
 
-## 项目结构
+没有 Qt 时可使用 `python main.py --web` 启动浏览器版；无需安装依赖。
 
-```
-china_map_history/
-├── main.py              # 应用入口
-├── requirements.txt      # 依赖列表
-├── data/               # 数据文件
-│   └── provinces.json  # 省份数据
-├── src/                # 源代码
-│   ├── __init__.py
-│   ├── main_window.py   # 主窗口
-│   ├── left_sidebar.py  # 左侧边栏
-│   ├── right_panel.py   # 右侧信息面板
-│   └── data_manager.py  # 数据管理
-├── docs/               # 文档
-└── venv/               # 虚拟环境
-```
+## 功能
 
-## 使用指南
+- 34 条资料：名称、简称、英文名称、行政中心、来源类型、历史时间线和可追溯来源链接。
+- 组合筛选：支持中文、英文名称、简称及历史关键词；区域与来源类型可叠加，空结果如实显示。
+- **真实地理地图**：在线读取 DataV / 高德开放平台提供的全国省级矢量数据，或本地导入完整的省级 GeoJSON。34 个省级地区可逐一点击、高亮、筛选、缩放、平移、定位；保留全部额外源要素。位置示意为无网络的备用视图，不代表行政边界。
+- 标准地图原图：通过自然资源部标准地图服务获取正式地图，然后在本地导入 PNG/JPEG 原图查看，不裁切、不修改、不上传。软件不随附未获得授权的地图边界数据。
+- 按省查看简称、按时间查看关键历史线索及查阅来源。
+- 导出当前省份真实 DOCX；浏览器打印/保存为 PDF；Qt 桌面 PDF 保存对话框；导出当前筛选结果 JSON。
+- 中/英文界面切换。资料正文及时间线同步中英转换；出处名称保留中文原文。
+- 白色、炭黑、低饱和深蓝主题及响应式排版。
 
-1. **浏览省份：**
-   - 在左侧边栏点击省份列表
-   - 或使用搜索框搜索省份名称、简称或历史关键词
+## 资料和边界
 
-2. **查看信息：**
-   - 简介标签页：基础信息
-   - 简称由来标签页：历史背景
-   - 历史典故标签页：相关故事和诗词
+简称及基础信息参考国家智慧教育平台地理教材，并以各地地方志、政府或公开研究资料补充历史线索。每条数据提供基础教材以及一条区域参考资料。所有历史文本均为简短整理，不是完整省志；部分传统地名解释存在不同表述。区域分组针对浏览而设，不是行政区划规范；历史建置的范围并不等同于现代行政区。
 
-3. **筛选功能：**
-   - 使用区域下拉菜单按地区筛选
-   - 使用搜索框进行关键词搜索
+### 地理数据接入（v1.1）
 
-## 数据格式
+- 线上来源为 [DataV.GeoAtlas / 高德原始省级 GeoJSON](https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json)，提供方页面标明该版本数据更新于 2021.5，[官方说明](https://help.aliyun.com/zh/datav/datav-7-0/user-guide/datav-geoatlas-widgets/) 限定仅供学习交流。运行时按需获取，不把原始边界文件打包进公开仓库；请勿将此学习地图当作经审核的出版地图、导航地图或商用底图。未宣称独立审图号。
+- [天地图国家行政区划可视化数据](https://cloudcenter.tianditu.gov.cn/administrativeDivision) 是另一官方来源，本次从执行环境访问返回 HTTP 418 拦截；未取得官方数据文件。现支持导入依法获取的省级原始 GeoJSON，识别六位行政区划编码（adcode / gb / code），要求 34 个省级实体均存在，保留非省级附属源要素。导入不会向服务端发送地图内容，也不能代替对文件来源、许可、坐标系和审图状态的核实。
+- 以固定等距经纬度显示投影绘制源经纬度，不简化、不补绘、不合并、不裁切任何几何线段（缩放和平移仅改变视窗）；额外源要素以中性样式保留。数据不是实时行政边界、历史时期边界或精确测绘产品。
+- 浏览器通过明确的公共 HTTPS 端点读取，若网络/CORS 失败，可点击直达链接下载源文件后导入。Qt 桌面使用窄范围原生桥读取同一端点，避免嵌入浏览器跨域/网络限制，不向外发送文件或账户信息。
+- 自然资源部标准地图原图功能保留。正式制图及公开使用请遵守对应数据许可、图源标注和审图要求。
 
-省份数据存储在 `data/provinces.json` 中，格式如下：
+## 维护
 
-```json
-{
-  "name": "江苏",
-  "abbreviation": "苏",
-  "abbreviation_origin": {
-    "source": "简称来源说明",
-    "period": "历史时期",
-    "historical_context": "详细历史背景"
-  },
-  "related_stories": ["典故1", "典故2"],
-  "neighboring_provinces": ["上海", "浙江", "安徽", "山东"],
-  "region": "华东地区"
-}
+`data/provinces.json` 是唯一数据源，`web/template.html` 是界面源文件。修改后运行 `python build.py` 更新独立 HTML。原版 PyQt 框架代码保留于 `src/`，新入口不再调用旧占位界面，原始数据和代码可从 Git 历史查看。
+
+```bash
+python build.py
+python -m unittest discover -s tests -v
+node tests/test_ui.cjs /tmp
 ```
 
-## 开发计划
+Python 单元测试验证记录、简称、位置、来源字段以及离线产物一致性，Node 测试在受控 DOM 模拟环境中验证应用脚本、导出字节与交互逻辑。详见 `IMPLEMENTATION_SUMMARY.md` 的验收边界。
 
-- [x] 基础界面搭建
-- [x] 数据管理模块
-- [x] 搜索和筛选功能
-- [ ] 交互式地图集成
-- [ ] 历史时间线功能
-- [ ] 图片展示功能
-- [ ] 导出为 PDF/Word
-- [ ] 多语言支持
+## 后续方向
 
-## 贡献指南
+- 在依法取得合适的历史时期地理数据和使用依据后建设历史时期边界图。
+- 扩展逐条文献出处、实地图片授权、历史叙事及更多历史文本。
+- Windows 和 macOS 原生安装包、签名和真机测试。
 
-欢迎提交 Issue 和 Pull Request！
+原项目 README 声明采用 MIT License；后续发布时应由仓库所有者随源码补充正式许可证文本。
 
-## 许可证
+可选真实引擎集成测试（安装 Qt 后）：`python tests/qt_integration.py`。
 
-MIT License
-
-## 联系方式
-
-如有问题，请提交 Issue。
+真实地理层测试：下载上述原始 GeoJSON 到本地，运行 node tests/test_geo.cjs /path/to/100000_full.json 与 python tests/qt_geo_integration.py /path/to/100000_full.json；联网桌面桥测试 python tests/qt_online_integration.py。
