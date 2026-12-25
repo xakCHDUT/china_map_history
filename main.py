@@ -14,6 +14,7 @@ def main():
         from PyQt5.QtGui import QDesktopServices
         from PyQt5.QtWidgets import QApplication, QMainWindow
         from PyQt5.QtWebEngineWidgets import QWebEngineView, QWebEnginePage
+        from src.geo_loader import install_bridge
     except ImportError:
         print("PyQt5 / QtWebEngine 未安装；打开浏览器版（无需额外依赖）")
         webbrowser.open(path.as_uri())
@@ -39,6 +40,10 @@ def main():
 
     view = QWebEngineView(window)
     view.setPage(ReferencePage(view))
+    # The native bridge fetches only the public educational endpoint, on click.
+    bridge = install_bridge(view.page())
+    if bridge is not None:
+        app.aboutToQuit.connect(bridge.shutdown)
     window.setCentralWidget(view)
     view.load(QUrl.fromLocalFile(str(path)))
     # Transfer only user-initiated downloads to a selected local path.
