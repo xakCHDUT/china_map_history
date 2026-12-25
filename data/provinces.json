@@ -34,7 +34,10 @@
       }
     ],
     "capital_en": "Beijing",
-    "origin_en": "Jing is taken from the city name Beijing; jing also traditionally means a capital."
+    "origin_en": "Jing is taken from the city name Beijing; jing also traditionally means a capital.",
+    "story_title": "都城名进入简称",
+    "story": "北京的简称不来自古诸侯国，而是现代市名中“京”字的继承。辽代燕京、元代大都体现了同一地点在不同时代的都城角色变化。理解“京”要从城市的政治地理地位入手，而不能把历代都城名称视为同一行政区划。",
+    "story_en": "A capital city rather than an ancient state gives Beijing its abbreviation. Yanjing under the Liao and Dadu under the Yuan illustrate how the political role of the same area changed. Historical capitals and present municipal boundaries are different concepts."
   },
   {
     "name": "天津",
@@ -83,7 +86,10 @@
       }
     ],
     "capital_en": "Tianjin",
-    "origin_en": "Jin is taken from Tianjin and historically means a ferry crossing."
+    "origin_en": "Jin is taken from Tianjin and historically means a ferry crossing.",
+    "story_title": "从渡口到卫所",
+    "story": "“津”本义与渡口有关。海津镇、天津卫和天津府三次建置变化，分别涉及交通节点、军事建置和地方行政。近代天津开埠又强化港口城市的地位，市名中的“津”因此是一条连接水运与城市发展的线索。",
+    "story_en": "Jin historically refers to a crossing. Haijin Town, Tianjin Guard and Tianjin Prefecture mark changes in transport, military and administrative organization. The opening of the port later reinforced the city's maritime role."
   },
   {
     "name": "河北",
@@ -120,7 +126,10 @@
       }
     ],
     "capital_en": "Shijiazhuang",
-    "origin_en": "Ji recalls the historical region Jizhou. Hebei means north of the Yellow River; its modern boundaries are not those of ancient Jizhou."
+    "origin_en": "Ji recalls the historical region Jizhou. Hebei means north of the Yellow River; its modern boundaries are not those of ancient Jizhou.",
+    "story_title": "古九州与现代省名",
+    "story": "河北的名称用于描述黄河以北，冀则保留了古冀州这一传统地域称呼。1928年直隶改称河北，显示现代省名和古州名是两套不同的命名体系。古州与现代省界不应一一对应。",
+    "story_en": "Hebei describes a position north of the Yellow River; Ji recalls the traditional name Jizhou. Zhili was renamed Hebei in 1928. Ancient regional designations and modern provinces have distinct boundaries."
   },
   {
     "name": "山西",
@@ -157,7 +166,10 @@
       }
     ],
     "capital_en": "Taiyuan",
-    "origin_en": "Jin refers to the Spring and Autumn state of Jin. Shanxi means west of the Taihang Mountains."
+    "origin_en": "Jin refers to the Spring and Autumn state of Jin. Shanxi means west of the Taihang Mountains.",
+    "story_title": "诸侯国留下的地名",
+    "story": "山西从太行山以西获得现代名称，晋则连接春秋晋国的历史记忆。明代山西承宣布政使司属于后世的行政建置。将“晋国—晋—山西”放在一起看，会发现简称能够保留古国记忆而省名表达自然地理。",
+    "story_en": "Shanxi is a physical-geographical name west of the Taihang Mountains, while Jin recalls the Spring and Autumn state. Ming provincial administration was a later institution; the short name preserves an ancient political memory, not its territorial extent."
   },
   {
     "name": "内蒙古",
@@ -194,7 +206,10 @@
       }
     ],
     "capital_en": "Hohhot",
-    "origin_en": "Inner Mongolia is the standard short form in the cited educational table. Meng is used on vehicle plates, a different convention."
+    "origin_en": "Inner Mongolia is the standard short form in the cited educational table. Meng is used on vehicle plates, a different convention.",
+    "story_title": "地区名称与民族区域自治",
+    "story": "名称沿用“内蒙古”这一区域称呼。1947年内蒙古自治政府的建立，是现代民族区域自治制度发展中的重要节点。教材简称使用“内蒙古”；车牌代字“蒙”属于另一套编码规则，不应混为一谈。",
+    "story_en": "The short form follows the regional name Inner Mongolia. The establishment of the autonomous government in 1947 is a modern institutional milestone. The educational abbreviation and the single-character vehicle plate code follow different conventions."
   },
   {
     "name": "辽宁",
@@ -231,7 +246,10 @@
       }
     ],
     "capital_en": "Shenyang",
-    "origin_en": "Liao is the first character of Liaoning; historic names Liaodong and Liaoxi relate to the Liao River region."
+    "origin_en": "Liao is the first character of Liaoning; historic names Liaodong and Liaoxi relate to the Liao River region.",
+    "story_title": "河流与区域称谓",
+    "story": "辽东、辽西是理解辽宁历史地理的关键名词，体现了辽河附近的方位关系。战国时期燕的辽东、辽西郡和清代盛京反映行政与政治中心的演变；现代简称辽直接取自辽宁省名。",
+    "story_en": "Liaodong and Liaoxi describe geographical relationships around the Liao River. Yan-era commanderies and Qing-era Shengjing mark different administrative periods. Modern Liao is derived directly from Liaoning."
   },
   {
     "name": "吉林",
@@ -268,7 +286,10 @@
       }
     ],
     "capital_en": "Changchun",
-    "origin_en": "Ji is the first character of Jilin; the province took its name from the former provincial capital Jilin City."
+    "origin_en": "Ji is the first character of Jilin; the province took its name from the former provincial capital Jilin City.",
+    "story_title": "一座城市影响一省命名",
+    "story": "吉林的省名承自历史上的行政中心吉林市，随后省会转移至长春。省名并未随着行政中心改变而改称长春；这说明地名具有历史延续性，而不只是当前省会的标签。",
+    "story_en": "The provincial name derives from the former administrative centre, Jilin City. Changchun later became the capital without renaming the province, illustrating historical continuity in geographical names."
   },
   {
     "name": "黑龙江",
@@ -311,7 +332,10 @@
       }
     ],
     "capital_en": "Harbin",
-    "origin_en": "Hei is the first character of Heilongjiang, the name of both the province and the river."
+    "origin_en": "Hei is the first character of Heilongjiang, the name of both the province and the river.",
+    "story_title": "从河名到省名",
+    "story": "黑龙江既是河流名，也逐步成为行政地名。清代黑龙江将军、1907年行省化、1954年合并松江省，是名称从军事行政系统向现代省制演变的几个节点。简称黑直接取省名首字。",
+    "story_en": "The river name became an administrative name. The Qing military governorship, establishment of a province in 1907 and merger with Songjiang in 1954 illustrate institutional change; Hei is the first character of Heilongjiang."
   },
   {
     "name": "上海",
@@ -348,7 +372,10 @@
       }
     ],
     "capital_en": "Shanghai",
-    "origin_en": "Hu is associated with a historic fishing device and the place name Hudu. Shen is a traditional alternative name for Shanghai."
+    "origin_en": "Hu is associated with a historic fishing device and the place name Hudu. Shen is a traditional alternative name for Shanghai.",
+    "story_title": "古地名与捕鱼文化",
+    "story": "沪与古代捕鱼工具、沪渎这一地名传统相关，而申是另一条历史别称线索。在学习简称时应区分沪这个正式常用简称与申这一别称；它们都体现城市名称并非只是现代行政区名称的机械截字。",
+    "story_en": "Hu recalls a historical fishing device and the name Hudu; Shen is a distinct traditional alternative name. The official short form and historical nickname should not be conflated."
   },
   {
     "name": "江苏",
@@ -379,7 +406,10 @@
       }
     ],
     "capital_en": "Nanjing",
-    "origin_en": "Jiangsu combines the first characters of Jiangning and Suzhou prefectures; Su is the provincial abbreviation."
+    "origin_en": "Jiangsu combines the first characters of Jiangning and Suzhou prefectures; Su is the provincial abbreviation.",
+    "story_title": "两座府城合成的省名",
+    "story": "江苏不是来自古吴国的单字简称。清代江南省分置时，江宁和苏州两个府名参与构成江苏省名，简称苏取自其中的苏州。安徽的命名也发生在这一制度背景中，可以把两省放在一起对照。",
+    "story_en": "Jiangsu does not derive its abbreviation from the ancient state of Wu. After Jiangnan was divided, Jiangning and Suzhou supplied the characters of the new province name. Anhui offers a useful comparison from the same institutional context."
   },
   {
     "name": "浙江",
@@ -416,7 +446,10 @@
       }
     ],
     "capital_en": "Hangzhou",
-    "origin_en": "Zhejiang takes its name from an old name for the Qiantang River. Zhe is its abbreviation."
+    "origin_en": "Zhejiang takes its name from an old name for the Qiantang River. Zhe is its abbreviation.",
+    "story_title": "以河名概括省域",
+    "story": "浙江是钱塘江的历史名称，河名再成为省名，浙作为简称便沿用了自然地理线索。这种机制与湖南湘、江西赣等由河流命名的简称相近，但这里是河名先进入全省名称。",
+    "story_en": "Zhejiang is a historical name for the Qiantang River; the river name became the province name. This is comparable to the landscape-based abbreviations Xiang and Gan, though here the river name first became the full provincial name."
   },
   {
     "name": "安徽",
@@ -453,7 +486,10 @@
       }
     ],
     "capital_en": "Hefei",
-    "origin_en": "Wan is associated with the ancient state of Wan and local mountains and waters of that name. Anhui combines Anqing and Huizhou."
+    "origin_en": "Wan is associated with the ancient state of Wan and local mountains and waters of that name. Anhui combines Anqing and Huizhou.",
+    "story_title": "二府省名和古皖地名",
+    "story": "安徽由安庆、徽州两府名合成，皖这一简称则与古皖国及皖山、皖水的地名传统相联系。它与江苏同出江南省分置的背景，却采取了不同的简称机制：一个取复合省名的字，另一个保存古地名。",
+    "story_en": "Anhui combines Anqing and Huizhou, while Wan recalls older names associated with the state of Wan and local landscape. Jiangsu and Anhui share a historical institutional context but use different abbreviation mechanisms."
   },
   {
     "name": "福建",
@@ -496,7 +532,10 @@
       }
     ],
     "capital_en": "Fuzhou",
-    "origin_en": "Min is an ancient regional name that appears in institutions such as Minzhong Commandery and the state of Min."
+    "origin_en": "Min is an ancient regional name that appears in institutions such as Minzhong Commandery and the state of Min.",
+    "story_title": "古地域称呼跨越朝代",
+    "story": "闽从秦代闽中郡，到唐代福建经略使，再到五代闽国，可以在不同历史建置中观察。这条线索说明同一个地名元素在朝代更替中能够长期保留，但机构的等级与管辖范围均可能变化。",
+    "story_en": "Min appears in names including Qin-era Minzhong Commandery, Tang-era Fujian administration and the Five Dynasties state of Min. The place-name element persisted through institutional changes; territorial extent did not necessarily remain constant."
   },
   {
     "name": "江西",
@@ -533,7 +572,10 @@
       }
     ],
     "capital_en": "Nanchang",
-    "origin_en": "Gan comes from the Gan River, a major waterway in Jiangxi. The province name reflects a historical regional designation."
+    "origin_en": "Gan comes from the Gan River, a major waterway in Jiangxi. The province name reflects a historical regional designation.",
+    "story_title": "江南西道与赣江",
+    "story": "江西省名与唐代江南西道这一地域名称有历史关联，赣则是赣江的简称来源。两条命名线索分别来自行政地理和自然水系，避免把江西误解成某条名为江西的河流。",
+    "story_en": "Jiangxi is historically associated with Jiangnan West Circuit, whereas Gan refers to the Gan River. Its full name and abbreviation connect administrative geography with a natural waterway."
   },
   {
     "name": "山东",
@@ -570,7 +612,10 @@
       }
     ],
     "capital_en": "Jinan",
-    "origin_en": "Lu refers to the Zhou-period state of Lu. Qi and Lu are cultural names for Shandong, not a claim that all of modern Shandong was part of Lu."
+    "origin_en": "Lu refers to the Zhou-period state of Lu. Qi and Lu are cultural names for Shandong, not a claim that all of modern Shandong was part of Lu.",
+    "story_title": "从鲁国到齐鲁文化",
+    "story": "鲁取自周代鲁国的历史地名。山东境内同时有齐、鲁等古国，曲阜鲁国故城与临淄齐国故城属于不同文化空间。现代简称只保留其中一个历史符号，并不意味着现代山东全境曾属于鲁国。",
+    "story_en": "Lu recalls the Zhou-period state of Lu. The Qi and Lu historical sites at Linzi and Qufu represent distinct cultural spaces; modern Shandong should not be equated with ancient Lu's territory."
   },
   {
     "name": "河南",
@@ -601,7 +646,10 @@
       }
     ],
     "capital_en": "Zhengzhou",
-    "origin_en": "Yu refers to Yuzhou, one of the traditional Nine Regions. Henan describes the area south of the Yellow River."
+    "origin_en": "Yu refers to Yuzhou, one of the traditional Nine Regions. Henan describes the area south of the Yellow River.",
+    "story_title": "传统九州概念",
+    "story": "豫对应传统九州之一的豫州，河南这一现代省名强调黄河以南的方位。古代九州是历史地理认知中的重要框架，不等同于今日省级区划，也不意味着豫州范围始终不变。",
+    "story_en": "Yu refers to Yuzhou, one of the traditional Nine Regions, while Henan is a directional name south of the Yellow River. The historical Nine Regions are not equivalent to the modern provincial map."
   },
   {
     "name": "湖北",
@@ -638,7 +686,10 @@
       }
     ],
     "capital_en": "Wuhan",
-    "origin_en": "E comes from the historical place name E. Hubei describes an area north of Dongting Lake."
+    "origin_en": "E comes from the historical place name E. Hubei describes an area north of Dongting Lake.",
+    "story_title": "湖广分置和古鄂名称",
+    "story": "鄂来自古代鄂地名，湖北则以洞庭湖以北的方位得名。秦代南郡等古代建置与清代湖广分置属于两种不同的时代背景。把湖北、湖南一起看，更容易理解湖泊作为命名基准的作用。",
+    "story_en": "E recalls a historical place name, while Hubei describes a position north of Dongting Lake. Qin administrative units and the later division of Huguang belong to distinct periods; the Hubei–Hunan pair illustrates directional naming."
   },
   {
     "name": "湖南",
@@ -675,7 +726,10 @@
       }
     ],
     "capital_en": "Changsha",
-    "origin_en": "Xiang comes from the Xiang River. Hunan describes an area south of Dongting Lake."
+    "origin_en": "Xiang comes from the Xiang River. Hunan describes an area south of Dongting Lake.",
+    "story_title": "洞庭湖与湘江的双重线索",
+    "story": "湖南的全称依据洞庭湖以南的方位，湘则取自湘江。唐代湖南观察使与清代湖广分置是行政名称演变的两处线索。省名和简称分别由湖与江解释，而不是同一个符号的缩写。",
+    "story_en": "Hunan describes the area south of Dongting Lake; Xiang comes from the Xiang River. Tang and Qing administrative milestones show that two distinct landscape elements can explain a full name and its abbreviation."
   },
   {
     "name": "广东",
@@ -712,7 +766,10 @@
       }
     ],
     "capital_en": "Guangzhou",
-    "origin_en": "Yue is related to historical Baiyue and Nanyue names. Ancient Yue territories should not be equated with modern Guangdong."
+    "origin_en": "Yue is related to historical Baiyue and Nanyue names. Ancient Yue territories should not be equated with modern Guangdong.",
+    "story_title": "古越与现代广东",
+    "story": "粤与古百越及南粤名称有关，它保存的是岭南历史地理记忆。秦在岭南设置南海等郡是行政体系变化的节点。古代百越所指范围不能直接套用到现代广东省，现代简称是一种文化延续而非古界复原。",
+    "story_en": "Yue recalls historical Baiyue and Nanyue names in Lingnan. Qin commanderies mark administrative change. Ancient Yue should not be treated as the territorial outline of modern Guangdong."
   },
   {
     "name": "广西",
@@ -749,7 +806,10 @@
       }
     ],
     "capital_en": "Nanning",
-    "origin_en": "Gui is associated with historical place names such as Guilin Commandery."
+    "origin_en": "Gui is associated with historical place names such as Guilin Commandery.",
+    "story_title": "桂林郡与自治区",
+    "story": "桂联系古桂林郡等历史称谓，广西现代行政建置则经历1958年自治区设立。桂林这个历史地名与今天省级行政区的名称来源有关，但不能用一座现代城市的边界解释全区简称。",
+    "story_en": "Gui recalls historical names such as Guilin Commandery. The autonomous region was established in 1958. The older place name is a regional historical clue, not the boundary of the modern city or autonomous region."
   },
   {
     "name": "海南",
@@ -780,7 +840,10 @@
       }
     ],
     "capital_en": "Haikou",
-    "origin_en": "Qiong is associated with historical names such as Qiongzhou."
+    "origin_en": "Qiong is associated with historical names such as Qiongzhou.",
+    "story_title": "琼州与独立建省",
+    "story": "琼与琼州等传统地名相关。1988年海南设省是现代行政史中的关键节点；传统岛屿地名、古代建置和当代省制应区分。琼不是对现代海南两字中任何一个字的简写，而是历史地名沿用。",
+    "story_en": "Qiong recalls historical names such as Qiongzhou. The creation of Hainan Province in 1988 is a separate modern milestone. Its abbreviation preserves an older place name rather than a character of the new provincial name."
   },
   {
     "name": "重庆",
@@ -823,7 +886,10 @@
       }
     ],
     "capital_en": "Chongqing",
-    "origin_en": "Yu comes from the historical name Yuzhou; Chongqing is a separate historical name."
+    "origin_en": "Yu comes from the historical name Yuzhou; Chongqing is a separate historical name.",
+    "story_title": "渝州、重庆府、直辖市",
+    "story": "渝来自渝州，而重庆这一名称在宋代重庆府建置中形成。1997年设立直辖市又是新的制度节点。现代市名、简称及行政等级分别来自不同历史阶段，适合用三节点时间线理解。",
+    "story_en": "Yu comes from Yuzhou, while Chongqing was associated with the Song-era prefecture. The municipality established in 1997 is a later milestone. Name, abbreviation and administrative status belong to different historical stages."
   },
   {
     "name": "四川",
@@ -860,7 +926,10 @@
       }
     ],
     "capital_en": "Chengdu",
-    "origin_en": "Chuan comes from Sichuan, while Shu recalls ancient Shu. Sichuan developed from the Song-era four circuits of Chuanxia, not four rivers."
+    "origin_en": "Chuan comes from Sichuan, while Shu recalls ancient Shu. Sichuan developed from the Song-era four circuits of Chuanxia, not four rivers.",
+    "story_title": "川峡四路与古蜀",
+    "story": "川取四川省名，蜀保留古蜀的历史地名。宋代川峡四路与四川名称形成相关，因此不宜用“四条河流”解释四川。双简称正好体现后世行政命名与更早区域文化名称并存。",
+    "story_en": "Chuan derives from Sichuan; Shu recalls ancient Shu. The Song-era four circuits of Chuanxia explain the historical name more directly than a supposed four rivers. The two abbreviations preserve distinct naming mechanisms."
   },
   {
     "name": "贵州",
@@ -903,7 +972,10 @@
       }
     ],
     "capital_en": "Guiyang",
-    "origin_en": "Gui is taken from Guizhou; Qian refers to historical names such as Qianzhong Circuit."
+    "origin_en": "Gui is taken from Guizhou; Qian refers to historical names such as Qianzhong Circuit.",
+    "story_title": "现代省名与历史黔地",
+    "story": "贵取贵州省名，黔与黔中等历史地名关联。唐代黔中道、明代贵州布政使司属于不同建置，不能仅凭共同的字推定边界相同。贵州通过两个简称保留现代名称与历史地名的两条线索。",
+    "story_en": "Gui comes from Guizhou; Qian recalls names such as Qianzhong. Tang circuits and Ming provincial administrations differed in institutional and territorial extent. The dual abbreviations preserve two name traditions."
   },
   {
     "name": "云南",
@@ -940,7 +1012,10 @@
       }
     ],
     "capital_en": "Kunming",
-    "origin_en": "Yun is the first character of Yunnan; Dian relates to the ancient Dian state and geographical names such as Dian Lake."
+    "origin_en": "Yun is the first character of Yunnan; Dian relates to the ancient Dian state and geographical names such as Dian Lake.",
+    "story_title": "古滇文明与云南省名",
+    "story": "云取云南之首字，滇与滇池、古滇国有关。石寨山和河泊所遗址为认识古滇文明提供实物线索。这使云南的双简称不仅有字词来源，也能与考古和区域文明研究连接。",
+    "story_en": "Yun is taken from Yunnan, while Dian recalls Dian Lake and the ancient Dian state. Sites such as Shizhaishan and Hebosuo provide archaeological evidence, linking the abbreviation to regional history."
   },
   {
     "name": "西藏",
@@ -977,7 +1052,10 @@
       }
     ],
     "capital_en": "Lhasa",
-    "origin_en": "Zang comes from the Chinese place name Xizang; historical regional names and the modern autonomous region should be distinguished."
+    "origin_en": "Zang comes from the Chinese place name Xizang; historical regional names and the modern autonomous region should be distinguished.",
+    "story_title": "历史区域名称与现代建置",
+    "story": "藏取自西藏名称。历史时期的地域称谓和现代自治区域名称具有不同的语境，1959年民主改革、1965年自治区成立体现现代制度发展。这里的时间线记录建置与名称，不尝试复原任何历史边界。",
+    "story_en": "Zang comes from Xizang. Historical regional designations and the modern autonomous region belong to distinct contexts. The 1959 reform and 1965 establishment are modern institutional milestones, not reconstructed historical boundaries."
   },
   {
     "name": "陕西",
@@ -1014,7 +1092,10 @@
       }
     ],
     "capital_en": "Xi'an",
-    "origin_en": "Shan comes from Shaanxi, a name related to the area west of Shanyuan. Qin refers to the ancient state of Qin."
+    "origin_en": "Shan comes from Shaanxi, a name related to the area west of Shanyuan. Qin refers to the ancient state of Qin.",
+    "story_title": "陕原方位与秦国历史",
+    "story": "陕取陕西，名称与陕原以西的传统地理称谓有关；秦连接秦国的历史记忆。这种双简称一方取现代省名，一方取古国，与四川川、蜀的结构相似。",
+    "story_en": "Shan comes from Shaanxi, related to the area west of Shanyuan; Qin recalls the ancient state. The pairing resembles Sichuan's Chuan and Shu: one derives from the modern name, the other recalls an older polity."
   },
   {
     "name": "甘肃",
@@ -1051,7 +1132,10 @@
       }
     ],
     "capital_en": "Lanzhou",
-    "origin_en": "Gan comes from Gansu, a name associated with Ganzhou and Suzhou. Long relates to Longshan and Longyou."
+    "origin_en": "Gan comes from Gansu, a name associated with Ganzhou and Suzhou. Long relates to Longshan and Longyou.",
+    "story_title": "甘州肃州与陇右地理",
+    "story": "甘肃名称联系甘州和肃州，甘为省名简称；陇与陇山、陇右等自然、历史地理名称有关。元代甘肃行省是后世省级建置的重要线索，双简称则保留两种历史命名逻辑。",
+    "story_en": "Gansu is associated with Ganzhou and Suzhou; Gan comes from the full name, while Long recalls Longshan and Longyou. Yuan provincial organization is a later institutional clue; the two short forms have distinct geographical associations."
   },
   {
     "name": "青海",
@@ -1088,7 +1172,10 @@
       }
     ],
     "capital_en": "Xining",
-    "origin_en": "Qing is taken from Qinghai, named for Qinghai Lake."
+    "origin_en": "Qing is taken from Qinghai, named for Qinghai Lake.",
+    "story_title": "青海湖成为省名",
+    "story": "青海得名于青海湖，青由全称首字而来。1928年的建省决议与1929年省政府成立应区分，历史事件的时间点不是一个笼统结论。青海可作为自然地名行政化的典型案例。",
+    "story_en": "Qinghai takes its name from Qinghai Lake. The 1928 decision and the 1929 establishment of provincial government are distinct dates. Qinghai exemplifies a natural geographic name adopted for a province."
   },
   {
     "name": "宁夏",
@@ -1119,7 +1206,10 @@
       }
     ],
     "capital_en": "Yinchuan",
-    "origin_en": "Ning is the first character of Ningxia."
+    "origin_en": "Ning is the first character of Ningxia.",
+    "story_title": "地域称呼与现代建置",
+    "story": "宁取自宁夏全称，1958年宁夏回族自治区成立是现代省级建置的关键日期。名称的历史来源、行政等级和现代区划范围具有不同的含义，简称宁并不单独指任何特定时代的疆域。",
+    "story_en": "Ning is the first character of Ningxia. The autonomous region's establishment in 1958 is a key modern milestone. The name, administrative status and boundaries are distinct historical concepts."
   },
   {
     "name": "新疆",
@@ -1156,7 +1246,10 @@
       }
     ],
     "capital_en": "Urumqi",
-    "origin_en": "Xin is the first character of Xinjiang."
+    "origin_en": "Xin is the first character of Xinjiang.",
+    "story_title": "清代建省与自治区",
+    "story": "新取新疆首字。1884年清代建省与1955年自治区成立是解释现代建置演变的重要节点。这里使用简明行政史时间线，区别地域名称传统与现代行政制度，不对相关历史疆域作推断。",
+    "story_en": "Xin is the first character of Xinjiang. Qing provincial establishment in 1884 and the autonomous region in 1955 are significant modern institutional milestones, distinct from older regional names."
   },
   {
     "name": "香港",
@@ -1187,7 +1280,10 @@
       }
     ],
     "capital_en": "Hong Kong",
-    "origin_en": "Gang is taken from the Chinese name Xianggang (Hong Kong)."
+    "origin_en": "Gang is taken from the Chinese name Xianggang (Hong Kong).",
+    "story_title": "地名与特别行政区",
+    "story": "港取香港地名中的港字，1997年7月1日香港特别行政区成立。简称来源反映既有地名；现代行政建置日期反映制度演变。两者不是同一事件，不宜据当代制度名称倒推地名起源。",
+    "story_en": "Gang is taken from Xianggang, the Chinese name for Hong Kong. The Special Administrative Region was established in 1997. The origin of the geographical name and the institutional date are separate matters."
   },
   {
     "name": "澳门",
@@ -1224,7 +1320,10 @@
       }
     ],
     "capital_en": "Macao",
-    "origin_en": "Ao is taken from the Chinese name Aomen (Macao); ao also refers to a harbour or bay."
+    "origin_en": "Ao is taken from the Chinese name Aomen (Macao); ao also refers to a harbour or bay.",
+    "story_title": "澳的海湾含义",
+    "story": "澳字与港湾含义相联系，澳门还存在濠镜等历史名称。1999年12月20日澳门特别行政区成立是现代制度节点。学习澳这一简称时，可把它放在港口地名及历史交通的命名语境中。",
+    "story_en": "Ao comes from Aomen, the Chinese name for Macao, and also denotes a harbour or bay. Historical names such as Haojing predate the establishment of the SAR in 1999."
   },
   {
     "name": "台湾",
@@ -1261,6 +1360,9 @@
       }
     ],
     "capital_en": "Taipei",
-    "origin_en": "Tai is the first character of Taiwan."
+    "origin_en": "Tai is the first character of Taiwan.",
+    "story_title": "地名与清代建省",
+    "story": "台直接取自台湾地名中的台字。清廷1885年决定台湾建省，是一项历史行政建置事件；该事件与岛屿名称形成是不同的问题。此处采用教材简称表及公开历史资料，不绘制历史或现实政治边界的推演。",
+    "story_en": "Tai is the first character of Taiwan. The Qing decision to establish a province in 1885 is an administrative milestone distinct from the origin of the island's name. The atlas records names and documented events rather than inferring historical borders."
   }
 ]
